@@ -1,25 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Lititch – Web developer & tech content creator">
+    <meta name="description" content="نصمم مواقع عصرية في الجزائر تعمل جيدا على الهاتف">
+    <link rel="icon" href="images/haitham.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="website.css">
-    <title>Lititch | Web Developer</title>
+    <title>هيثم أفكير | تصميم مواقع في الجزائر</title>
 </head>
 <body>
 
 <div class="progress"></div>
 <header>
     <a href="#" class="logo">lititch<span>.</span></a>
+    <div class="langs" dir="ltr"><button data-l="ar">ع</button><button data-l="fr">FR</button><button data-l="en">EN</button></div>
     <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="navigation">
-        <a href="#home" class="active"><i class="fa-solid fa-house"></i>Home</a>
-        <a href="#services"><i class="fa-solid fa-laptop-code"></i>Services</a>
-        <a href="#projects"><i class="fa-solid fa-diagram-project"></i>Projects</a>
-        <a href="#contacts"><i class="fa-solid fa-envelope"></i>Contacts</a>
-    </nav>
+    <nav class="navigation"><a href="#home" class="active"><i class="fa-solid fa-house"></i><span data-t="n0" >الرئيسية</span></a><a href="#services"><i class="fa-solid fa-laptop-code"></i><span data-t="n1" >الخدمات</span></a><a href="#projects"><i class="fa-solid fa-diagram-project"></i><span data-t="n2" >المشاريع</span></a><a href="#about"><i class="fa-solid fa-user"></i><span data-t="n5" >من أنا</span></a><a href="#contacts"><i class="fa-solid fa-envelope"></i><span data-t="n3" >تواصل</span></a></nav>
 </header>
 
 <section class="main" id="home">
@@ -31,9 +28,10 @@
     <i class="fa-solid fa-terminal float f5"></i>
 
     <div class="hero-text">
-        <h2>Hello, This is Lititch <br><span class="glitch" data-text="Web developer">Web developer</span></h2>
-        <h3>I Build <span id="typed"></span><span class="caret"></span></h3>
-        <a href="#projects" class="main-but">Take a Look !</a>
+        <h2><span data-t="hi" >أنا هيثم، مطور ويب من الجزائر</span> <br><span class="glitch" data-t="big" data-text="موقعك الاحترافي">موقعك الاحترافي</span></h2>
+        <h3><span data-t="build" >نصمم لك</span> <span id="typed"></span><span class="caret"></span></h3>
+        <p class="lead"><b data-t="h1">موقع يعرّف بمشروعك</b> <span data-t="sub" >ويسهّل على زبائنك التواصل معك، ويعمل جيدا على الهاتف.</span></p>
+        <div class="actions"><a href="https://wa.me/213541508497" data-wa target="_blank" rel="noopener" class="main-but" data-t="cta">اطلب موقعك على واتساب</a><a href="#projects" class="ghost" data-t="see">شاهد أعمالي</a></div>
         <div class="social-icons">
             <a href="https://discord.gg/jDGR4bNKu" target="_blank" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
             <a href="https://www.linkedin.com/in/haitham-afkir-03865a436/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -42,7 +40,7 @@
         </div>
     </div>
 
-    <div class="phone" aria-hidden="true">
+    <div class="phone" aria-hidden="true" dir="ltr">
         <div class="screen">
             <div class="code">
                 <span class="k">const</span> dev = {<br>
@@ -63,28 +61,13 @@
 </section>
 
 <section class="cards" id="services">
-    <h2 class="title">Services</h2>
-    <div class="content">
-        <div class="card">
-            <div class="icon"><i class="fa-solid fa-code"></i></div>
-            <div class="info">
-                <h3>Web Development</h3>
-                <p>We build modern websites that make your brand stand out, attract customers, and turn your ideas into a powerful digital experience.</p>
-            </div>
-        </div>
-        <div class="card" dir="rtl">
-            <div class="icon"><i class="fa-solid fa-laptop-code"></i></div>
-            <div class="info">
-                <h3>تطوير المواقع</h3>
-                <p>نبني مواقع عصرية تجعل علامتك مميزة، وتجذب العملاء، وتحول أفكارك إلى تجربة رقمية احترافية وقوية تساعدك على النجاح.</p>
-            </div>
-        </div>
-    </div>
+    <h2 data-t="s" class="title">خدماتنا</h2>
+    <div class="content"><div class="card"><div class="icon"><i class="fa-solid fa-bullhorn"></i></div><div class="info"><h3 data-t="s1" >صفحة هبوط</h3><p data-t="s1d" >صفحة واحدة لمنتجك أو إعلانك بزر طلب واضح.</p><a href="https://wa.me/213541508497" data-wa target="_blank" rel="noopener" data-s="s1" class="more-details" data-t="quote">اطلب السعر</a></div></div><div class="card"><div class="icon"><i class="fa-solid fa-store"></i></div><div class="info"><h3 data-t="s2" >موقع لمحل أو شركة</h3><p data-t="s2d" >عرّف بخدماتك وعنوانك وأوقات العمل وطرق التواصل.</p><a href="https://wa.me/213541508497" data-wa target="_blank" rel="noopener" data-s="s2" class="more-details" data-t="quote">اطلب السعر</a></div></div><div class="card"><div class="icon"><i class="fa-solid fa-cart-shopping"></i></div><div class="info"><h3 data-t="s3" >متجر إلكتروني</h3><p data-t="s3d" >اعرض منتجاتك واستقبل الطلبات عبر الإنترنت.</p><a href="https://wa.me/213541508497" data-wa target="_blank" rel="noopener" data-s="s3" class="more-details" data-t="quote">اطلب السعر</a></div></div></div>
 </section>
 
 <section class="projects" id="projects">
     <div class="bg-grid dark"></div>
-    <h2 class="title">Projects</h2>
+    <h2 data-t="p" class="title">المشاريع</h2>
     <div class="content">
         <div class="project-card">
             <div class="project-img">
@@ -93,9 +76,9 @@
             </div>
             <div class="project-info">
                 <p class="project-cat">tadkir site</p>
-                <p class="project-title">
-                    <span>Tadkir.site is an Islamic platform offering Quranic verses, daily adhkar, and a digital tasbih.</span>
-                    <a href="https://tadkir.site/" target="_blank" class="more-details">more details</a>
+                <p class="project-title desc">
+                    <span data-t="p1" >منصة إسلامية تقدم آيات قرآنية وأذكارا يومية ومسبحة رقمية.</span>
+                    <a href="https://tadkir.site/" target="_blank" class="more-details" data-t="visit">زيارة الموقع</a>
                 </p>
             </div>
         </div>
@@ -107,31 +90,35 @@
             </div>
             <div class="project-info">
                 <p class="project-cat">trkiz site</p>
-                <p class="project-title">
-                    <span>Trkiz is a study-focus app: add your subjects, track videos, timers and notes for each one.</span>
-                    <a href="https://lititcho.github.io/trkiz/" target="_blank" class="more-details">more details</a>
+                <p class="project-title desc">
+                    <span data-t="p2" >تطبيق للتركيز في الدراسة: أضف موادك وتابع الفيديوهات والمؤقتات والملاحظات.</span>
+                    <a href="https://lititcho.github.io/trkiz/" target="_blank" class="more-details" data-t="visit">زيارة الموقع</a>
                 </p>
             </div>
         </div>
     </div>
 </section>
 
+<section class="cards" id="process"><h2 data-t="w" class="title">كيف نعمل</h2><div class="content"><div class="card step"><b class="num">1</b><div class="info"><p data-t="w1" >نتحدث عن مشروعك وما تحتاجه.</p></div></div><div class="card step"><b class="num">2</b><div class="info"><p data-t="w2" >أقترح عليك التصميم وتعطيني رأيك.</p></div></div><div class="card step"><b class="num">3</b><div class="info"><p data-t="w3" >أطور الموقع وتجربه بنفسك.</p></div></div><div class="card step"><b class="num">4</b><div class="info"><p data-t="w4" >ننشر الموقع على الإنترنت.</p></div></div></div></section>
+<section class="about" id="about"><div class="bg-grid dark"></div><img src="images/haitham.jpg" alt="هيثم"><div><h2 data-t="a" class="title">من أنا</h2><p data-t="ad" >اسمي هيثم أفكير (Lititch)، مطور ويب من الجزائر وصانع محتوى تقني.</p></div></section>
+<section class="cards" id="faq"><h2 data-t="f" class="title">أسئلة شائعة</h2><div class="faq"><details class="card"><summary data-t="q1" >كم سعر الموقع؟</summary><p data-t="r1" >حسب نوع الموقع وعدد الصفحات. أرسل لي التفاصيل لأعطيك السعر.</p></details><details class="card"><summary data-t="q2" >كم يستغرق العمل؟</summary><p data-t="r2" >نحدد المدة معا قبل البدء حسب حجم المشروع.</p></details><details class="card"><summary data-t="q3" >هل يعمل الموقع على الهاتف؟</summary><p data-t="r3" >نعم، يُصمم ليعمل على الهاتف والحاسوب.</p></details></div></section>
 <section class="cards contact" id="contacts">
-    <h2 class="title">Let's work together!</h2>
+    <h2 data-t="c" class="title">لنعمل معا!</h2>
     <div class="content">
         <div class="card">
             <div class="icon"><i class="fas fa-envelope"></i></div>
-            <div class="info"><h3>Email</h3><p>haithamafkir1@gmail.com</p></div>
+            <div class="info"><h3 data-t="email" >البريد</h3><p><a href="mailto:haithamafkir1@gmail.com">haithamafkir1@gmail.com</a></p></div>
         </div>
         <div class="card">
             <div class="icon"><i class="fas fa-phone"></i></div>
-            <div class="info"><h3>Phone</h3><p dir="ltr">+213 541508497</p></div>
+            <div class="info"><h3 data-t="phone" >الهاتف</h3><p dir="ltr"><a href="tel:+213541508497">+213 541 50 84 97</a></p></div>
         </div>
     </div>
+<form id="form" class="card"><label><span data-t="name" >اسمك</span><input name="n" required></label><label><span data-t="type" >نوع الموقع</span><select name="s"><option data-t="s1" value="s1">صفحة هبوط</option><option data-t="s2" value="s2">موقع لمحل أو شركة</option><option data-t="s3" value="s3">متجر إلكتروني</option></select></label><label><span data-t="msg" >تفاصيل المشروع</span><textarea name="m" rows="4"></textarea></label><button class="main-but" data-t="send">أرسل عبر واتساب</button></form>
 </section>
 
 <footer class="footer">
-    <p class="footer-title">Copyrights @ <span>Haitham Afkir</span></p>
+    <p class="footer-title">© 2026 <span>Haitham Afkir</span> · <span data-t="rights" >جميع الحقوق محفوظة</span></p>
     <div class="social-icons">
         <a href="https://discord.gg/jDGR4bNKu" target="_blank" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
         <a href="https://www.linkedin.com/in/haitham-afkir-03865a436/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -140,10 +127,29 @@
     </div>
 </footer>
 
+<a href="https://wa.me/213541508497" data-wa target="_blank" rel="noopener" class="wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 <div class="cursor-glow"></div>
 <script>
+// language
+const D={"ar": {"title": "هيثم أفكير | تصميم مواقع في الجزائر", "desc": "نصمم مواقع عصرية في الجزائر تعمل جيدا على الهاتف", "n0": "الرئيسية", "n1": "الخدمات", "n2": "المشاريع", "n5": "من أنا", "n3": "تواصل", "hi": "أنا هيثم، مطور ويب من الجزائر", "big": "موقعك الاحترافي", "build": "نصمم لك", "cta": "اطلب موقعك على واتساب", "see": "شاهد أعمالي", "h1": "موقع يعرّف بمشروعك", "sub": "ويسهّل على زبائنك التواصل معك، ويعمل جيدا على الهاتف.", "s": "خدماتنا", "s1": "صفحة هبوط", "s1d": "صفحة واحدة لمنتجك أو إعلانك بزر طلب واضح.", "s2": "موقع لمحل أو شركة", "s2d": "عرّف بخدماتك وعنوانك وأوقات العمل وطرق التواصل.", "s3": "متجر إلكتروني", "s3d": "اعرض منتجاتك واستقبل الطلبات عبر الإنترنت.", "quote": "اطلب السعر", "p": "المشاريع", "p1": "منصة إسلامية تقدم آيات قرآنية وأذكارا يومية ومسبحة رقمية.", "p2": "تطبيق للتركيز في الدراسة: أضف موادك وتابع الفيديوهات والمؤقتات والملاحظات.", "visit": "زيارة الموقع", "w": "كيف نعمل", "w1": "نتحدث عن مشروعك وما تحتاجه.", "w2": "أقترح عليك التصميم وتعطيني رأيك.", "w3": "أطور الموقع وتجربه بنفسك.", "w4": "ننشر الموقع على الإنترنت.", "a": "من أنا", "ad": "اسمي هيثم أفكير (Lititch)، مطور ويب من الجزائر وصانع محتوى تقني.", "f": "أسئلة شائعة", "q1": "كم سعر الموقع؟", "r1": "حسب نوع الموقع وعدد الصفحات. أرسل لي التفاصيل لأعطيك السعر.", "q2": "كم يستغرق العمل؟", "r2": "نحدد المدة معا قبل البدء حسب حجم المشروع.", "q3": "هل يعمل الموقع على الهاتف؟", "r3": "نعم، يُصمم ليعمل على الهاتف والحاسوب.", "c": "لنعمل معا!", "name": "اسمك", "type": "نوع الموقع", "msg": "تفاصيل المشروع", "send": "أرسل عبر واتساب", "hello": "السلام عليكم، أريد موقعا.", "phone": "الهاتف", "email": "البريد", "rights": "جميع الحقوق محفوظة"}, "fr": {"title": "Haitham Afkir | Création de sites web en Algérie", "desc": "Sites web modernes en Algérie, adaptés au mobile", "n0": "Accueil", "n1": "Services", "n2": "Projets", "n5": "À propos", "n3": "Contact", "hi": "Je suis Haitham, développeur web en Algérie", "big": "Votre site pro", "build": "Je crée", "cta": "Commander sur WhatsApp", "see": "Voir mes projets", "h1": "Un site qui présente votre activité", "sub": "et facilite le contact avec vos clients, même sur mobile.", "s": "Services", "s1": "Landing page", "s1d": "Une page pour votre produit ou publicité, avec un bouton de commande clair.", "s2": "Site vitrine", "s2d": "Présentez vos services, adresse, horaires et contacts.", "s3": "Boutique en ligne", "s3d": "Affichez vos produits et recevez des commandes en ligne.", "quote": "Demander le prix", "p": "Projets", "p1": "Plateforme islamique : versets du Coran, adhkar quotidiens et tasbih numérique.", "p2": "Application de concentration : matières, vidéos, minuteurs et notes.", "visit": "Visiter le site", "w": "Comment on travaille", "w1": "On parle de votre projet et de vos besoins.", "w2": "Je propose un design et vous donnez votre avis.", "w3": "Je développe le site et vous le testez.", "w4": "On met le site en ligne.", "a": "À propos de moi", "ad": "Je m’appelle Haitham Afkir (Lititch), développeur web en Algérie et créateur de contenu tech.", "f": "Questions fréquentes", "q1": "Combien coûte un site ?", "r1": "Cela dépend du type de site et du nombre de pages. Envoyez-moi les détails.", "q2": "Quel est le délai ?", "r2": "Nous fixons le délai ensemble avant de commencer.", "q3": "Le site marche-t-il sur mobile ?", "r3": "Oui, il est conçu pour mobile et ordinateur.", "c": "Travaillons ensemble !", "name": "Votre nom", "type": "Type de site", "msg": "Détails du projet", "send": "Envoyer sur WhatsApp", "hello": "Bonjour, je voudrais un site web.", "phone": "Téléphone", "email": "E-mail", "rights": "Tous droits réservés"}, "en": {"title": "Haitham Afkir | Web developer in Algeria", "desc": "Modern, mobile-friendly websites made in Algeria", "n0": "Home", "n1": "Services", "n2": "Projects", "n5": "About", "n3": "Contact", "hi": "I’m Haitham, a web developer in Algeria", "big": "Your pro website", "build": "I build", "cta": "Order on WhatsApp", "see": "See my work", "h1": "A website that presents your business", "sub": "and makes it easy for customers to reach you, on any phone.", "s": "Services", "s1": "Landing page", "s1d": "One page for your product or ad, with a clear order button.", "s2": "Business website", "s2d": "Show your services, address, hours and contacts.", "s3": "Online store", "s3d": "Display your products and receive orders online.", "quote": "Ask for a price", "p": "Projects", "p1": "An Islamic platform with Quran verses, daily adhkar and a digital tasbih.", "p2": "A study-focus app: subjects, videos, timers and notes.", "visit": "Visit site", "w": "How we work", "w1": "We talk about your project and needs.", "w2": "I propose a design and you give feedback.", "w3": "I build the site and you test it.", "w4": "We put the site online.", "a": "About me", "ad": "I’m Haitham Afkir (Lititch), a web developer in Algeria and tech content creator.", "f": "Common questions", "q1": "How much does a website cost?", "r1": "It depends on the type and number of pages. Send me the details.", "q2": "How long does it take?", "r2": "We agree on the timeline before starting.", "q3": "Will it work on phones?", "r3": "Yes, it is designed for phones and computers.", "c": "Let’s work together!", "name": "Your name", "type": "Type of site", "msg": "Project details", "send": "Send on WhatsApp", "hello": "Hello, I’d like a website.", "phone": "Phone", "email": "Email", "rights": "All rights reserved"}};
+const typed={ar:["صفحة هبوط","موقعا لشركتك","متجرا إلكترونيا"],fr:["une landing page","un site vitrine","une boutique en ligne"],en:["landing pages","business websites","online stores"]};
+let L='ar',words=typed.ar,w=0,c=0,del=false;
+const wurl=m=>'https://wa.me/213541508497?text='+encodeURIComponent(m);
+function setLang(l){
+  L=D[l]?l:'ar';words=typed[L];w=c=0;del=false;
+  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';document.title=D[L].title;
+  document.querySelectorAll('[data-t]').forEach(e=>{e.textContent=D[L][e.dataset.t];if(e.dataset.text!==undefined)e.dataset.text=e.textContent;});
+  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  document.querySelectorAll('[data-wa]').forEach(a=>a.href=wurl(D[L].hello+(a.dataset.s?' '+D[L][a.dataset.s]:'')));
+  try{localStorage.setItem('lang',L)}catch(e){}
+}
+document.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+document.getElementById('form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
+  location.href=wurl([D[L].hello,D[L].name+': '+f.get('n'),D[L].type+': '+D[L][f.get('s')],f.get('m')].join('\n'));};
+let saved='ar';try{saved=localStorage.getItem('lang')||'ar'}catch(e){}
+setLang(saved);
+
 // typing effect
-const words=["The Future","Modern Websites","Tech Content"];let w=0,c=0,del=false;
 const t=document.getElementById('typed');
 (function type(){
   const word=words[w];
